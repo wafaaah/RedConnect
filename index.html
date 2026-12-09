@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9f1239">
+  <meta name="description" content="RedConnect connects blood donors with people who need blood.">
+  <title>RedConnect — Blood, connected</title>
+  <style>
+    :root { color-scheme: light; --ink: #271b20; --muted: #6f5c64; --red: #9f1239; --pale: #fff1f3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem; background: radial-gradient(circle at 85% 10%, #ffe1e7 0, transparent 32rem), #fffaf9; color: var(--ink); font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(100%, 760px); padding: clamp(2rem, 7vw, 4.5rem); border: 1px solid #f1dce1; border-radius: 28px; background: rgba(255,255,255,.92); box-shadow: 0 24px 80px rgba(89,25,47,.10); }
+    .brand { display: inline-flex; align-items: center; gap: .65rem; color: var(--red); font-weight: 750; }
+    .mark { display: grid; width: 2.4rem; height: 2.4rem; place-items: center; border-radius: 50%; background: var(--pale); }
+    h1 { max-width: 12ch; margin: 2rem 0 1rem; font-size: clamp(2.6rem, 8vw, 4.5rem); line-height: 1.03; letter-spacing: -.055em; }
+    h1 span { color: var(--red); }
+    p { max-width: 57ch; color: var(--muted); }
+    .notice { margin: 2rem 0; padding: 1rem 1.15rem; border-left: 4px solid var(--red); border-radius: 8px; background: var(--pale); color: #582033; }
+    .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.75rem; }
+    a.button { display: inline-block; padding: .8rem 1.1rem; border: 1px solid var(--red); border-radius: 10px; color: var(--red); font-weight: 700; text-decoration: none; }
+    a.primary { background: var(--red); color: white; }
+    a.button:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(159,18,57,.15); }
+    .small { margin-top: 2.2rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="mark" aria-hidden="true">♥</span> RedConnect</div>
+    <h1>Blood, <span>connected.</span></h1>
+    <p>RedConnect connects blood donors with people who need blood, and helps communities find available blood stock.</p>
+    <div class="notice"><strong>About this page:</strong> The full RedConnect application uses Flask and SQLite. GitHub Pages can only display static files, so sign-in and database features require deployment to a Python web host.</div>
+    <div class="actions">
+      <a class="button primary" href="https://github.com/wafaaah/RedConnect/tree/main/RedConnect(Web%20Dev-%20Flask)/EDF/RedConnect/RedConnect">View the Flask app</a>
+      <a class="button" href="https://github.com/wafaaah/RedConnect/blob/main/README.md">Setup instructions</a>
+    </div>
+    <p class="small">For the complete interactive application, run it from the Flask project or deploy it to a Python hosting service.</p>
+  </main>
+</body>
+</html>
